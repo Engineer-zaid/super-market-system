@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name_ar": "لبن",
+    "name_en": "Milk",
+    "category": "Dairy",
+    "price": 35,
+    "stock": 50
+  },
+  {
+    "id": 2,
+    "name_ar": "سكر",
+    "name_en": "Sugar",
+    "category": "Grocery",
+    "price": 30,
+    "stock": 40
+  },
+  {
+    "id": 3,
+    "name_ar": "أرز",
+    "name_en": "Rice",
+    "category": "Grocery",
+    "price": 40,
+    "stock": 60
+  },
+  {
+    "id": 4,
+    "name_ar": "زيت",
+    "name_en": "Oil",
+    "category": "Oils",
+    "price": 65,
+    "stock": 25
+  },
+  {
+    "id": 5,
+    "name_ar": "مكرونة",
+    "name_en": "Pasta",
+    "category": "Grocery",
+    "price": 20,
+    "stock": 35
+  },
+  {
+    "id": 6,
+    "name_ar": "جبنة",
+    "name_en": "Cheese",
+    "category": "Dairy",
+    "price": 55,
+    "stock": 20
+  }
+]

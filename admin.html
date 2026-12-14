@@ -1,0 +1,196 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Market | Admin Dashboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header class="topbar">
+  <h2>🛒 Super Market</h2>
+  <div>
+    <span>لوحة تحكم المدير</span>
+    <a href="index.html">العودة للمتجر</a>
+  </div>
+</header>
+
+<main class="dashboard">
+
+  <h1>لوحة التحكم</h1>
+  <p class="subtitle">إدارة المتجر والمنتجات والمخزون والأقسام</p>
+
+  <!-- Statistics -->
+  <section class="stats">
+
+    <div class="stat-card">
+      <span>عدد المنتجات</span>
+      <h2 id="productCount">0</h2>
+    </div>
+
+    <div class="stat-card">
+      <span>قيمة المخزون</span>
+      <h2 id="stockValue">0 EGP</h2>
+    </div>
+
+    <div class="stat-card">
+      <span>عدد المبيعات</span>
+      <h2 id="salesCount">0</h2>
+    </div>
+
+  </section>
+
+  <!-- Add Product -->
+  <section class="panel">
+
+    <h2>➕ إضافة منتج جديد</h2>
+
+    <form id="productForm">
+
+      <input
+        id="nameAr"
+        type="text"
+        placeholder="اسم المنتج بالعربي"
+        required
+      >
+
+      <input
+        id="nameEn"
+        type="text"
+        placeholder="Product name in English"
+        required
+      >
+       <label for="productImage">صورة المنتج</label>
+
+<input
+  type="file"
+  id="productImage"
+  accept="image/*"
+>
+
+<img
+  id="imagePreview"
+  src=""
+  alt="معاينة الصورة"
+  style="display:none;width:120px;height:120px;object-fit:contain;"
+>
+
+
+      <select id="category" required>
+        <option value="">اختر قسم المنتج</option>
+        <option value="الخضروات والفاكهة">الخضروات والفاكهة</option>
+        <option value="الألبان والجبن">الألبان والجبن</option>
+        <option value="البقالة والحبوب">البقالة والحبوب</option>
+        <option value="الزيوت والصلصات">الزيوت والصلصات</option>
+        <option value="المشروبات">المشروبات</option>
+        <option value="السناكس والحلويات">السناكس والحلويات</option>
+        <option value="المجمدات">المجمدات</option>
+        <option value="المنظفات">المنظفات</option>
+      </select>
+
+      <input
+        id="price"
+        type="number"
+        min="0"
+        step="0.01"
+        placeholder="السعر بالجنيه"
+        required
+      >
+
+      <input
+        id="stock"
+        type="number"
+        min="0"
+        step="1"
+        placeholder="الكمية في المخزون"
+        required
+      >
+
+      <button type="submit">إضافة المنتج</button>
+
+    </form>
+
+  </section>
+
+  <!-- Products Management -->
+  <section class="panel">
+
+    <h2>📦 إدارة المنتجات والمخزون</h2>
+
+    <div class="table-tools">
+
+      <input
+        type="search"
+        id="adminSearch"
+        placeholder="ابحث عن منتج..."
+      >
+
+      <select id="adminCategoryFilter">
+        <option value="">كل الأقسام</option>
+        <option value="الخضروات والفاكهة">الخضروات والفاكهة</option>
+        <option value="الألبان والجبن">الألبان والجبن</option>
+        <option value="البقالة والحبوب">البقالة والحبوب</option>
+        <option value="الزيوت والصلصات">الزيوت والصلصات</option>
+        <option value="المشروبات">المشروبات</option>
+        <option value="السناكس والحلويات">السناكس والحلويات</option>
+        <option value="المجمدات">المجمدات</option>
+        <option value="المنظفات">المنظفات</option>
+      </select>
+
+    </div>
+
+    <div class="table-wrap">
+
+      <table>
+        <thead>
+          <tr>
+            <th>المنتج</th>
+            <th>القسم</th>
+            <th>السعر</th>
+            <th>المخزون</th>
+            <th>الإجراءات</th>
+          </tr>
+        </thead>
+
+        <tbody id="productsTable"></tbody>
+      </table>
+
+    </div>
+
+  </section>
+
+  <!-- Invoices -->
+  <section class="panel">
+
+    <h2>🧾 سجل الفواتير</h2>
+
+    <div class="table-wrap">
+
+      <table>
+        <thead>
+          <tr>
+            <th>رقم الفاتورة</th>
+            <th>التاريخ</th>
+            <th>الإجمالي</th>
+            <th>التفاصيل</th>
+          </tr>
+        </thead>
+
+        <tbody id="invoicesTable"></tbody>
+      </table>
+
+    </div>
+
+  </section>
+
+  <p class="notice">
+    تنبيه: التعديلات محفوظة على هذا المتصفح فقط، وليست مشتركة بين الزوار.
+  </p>
+
+</main>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

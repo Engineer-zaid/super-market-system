@@ -1,0 +1,225 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Super Market - كل احتياجات بيتك في مكان واحد">
+  <title>Super Market | سوبر ماركت</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+  <a href="#home" class="logo">🛒 Super Market</a>
+
+  <nav>
+    <a href="#home" id="homeLink">الرئيسية</a>
+    <a href="#categories">الأقسام</a>
+    <a href="#products" id="productsLink">المنتجات</a>
+    <a href="#cart" id="cartLink">السلة</a>
+    <a href="admin.html" id="adminLink">لوحة التحكم</a>
+  </nav>
+
+  <button id="langBtn">English</button>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="hero-tag">أهلاً بك في Super Market</span>
+
+    <h1 id="welcome">
+      كل احتياجات بيتك<br>
+      في مكان واحد
+    </h1>
+
+    <p id="subtitle">
+      تسوق بسهولة واستمتع بأفضل المنتجات والأسعار
+    </p>
+
+    <a href="#categories" class="shop-btn" id="shopBtn">
+      تسوق الآن ←
+    </a>
+
+    <div class="hero-points">
+      <span>✓ منتجات متنوعة</span>
+      <span>✓ تجربة تسوق سهلة</span>
+    </div>
+  </div>
+
+  <div class="hero-decoration">🛒</div>
+</section>
+
+<!-- Features -->
+<section class="features">
+  <div class="feature">
+    <span>🚚</span>
+    <div>
+      <strong>تسوق بسهولة</strong>
+      <small>اطلب منتجاتك بكل سهولة</small>
+    </div>
+  </div>
+
+  <div class="feature">
+    <span>🥬</span>
+    <div>
+      <strong>منتجات متنوعة</strong>
+      <small>كل احتياجاتك في مكان واحد</small>
+    </div>
+  </div>
+
+  <div class="feature">
+    <span>💳</span>
+    <div>
+      <strong>شراء سريع</strong>
+      <small>فاتورة واضحة لكل عملية شراء</small>
+    </div>
+  </div>
+</section>
+
+<main>
+
+  <!-- Categories -->
+  <section id="categories" class="categories-section">
+
+    <div class="section-heading">
+      <div>
+        <span class="section-tag">تسوق حسب احتياجك</span>
+        <h2>أقسام السوبر ماركت</h2>
+      </div>
+      <span class="product-count">اكتشف جميع الأقسام</span>
+    </div>
+
+    <div class="categories-grid">
+
+      <button class="category-card" data-category="الخضروات والفاكهة">
+        <span class="category-icon">🥬</span>
+        <strong>الخضروات والفاكهة</strong>
+        <small>Fresh Food</small>
+      </button>
+
+      <button class="category-card" data-category="الألبان والجبن">
+        <span class="category-icon">🥛</span>
+        <strong>الألبان والجبن</strong>
+        <small>Dairy Products</small>
+      </button>
+
+      <button class="category-card" data-category="البقالة والحبوب">
+        <span class="category-icon">🍚</span>
+        <strong>البقالة والحبوب</strong>
+        <small>Groceries</small>
+      </button>
+
+      <button class="category-card" data-category="الزيوت والصلصات">
+        <span class="category-icon">🫙</span>
+        <strong>الزيوت والصلصات</strong>
+        <small>Oils & Sauces</small>
+      </button>
+
+      <button class="category-card" data-category="المشروبات">
+        <span class="category-icon">🥤</span>
+        <strong>المشروبات</strong>
+        <small>Drinks</small>
+      </button>
+
+      <button class="category-card" data-category="السناكس والحلويات">
+        <span class="category-icon">🍫</span>
+        <strong>السناكس والحلويات</strong>
+        <small>Snacks & Sweets</small>
+      </button>
+
+      <button class="category-card" data-category="المجمدات">
+        <span class="category-icon">🧊</span>
+        <strong>المجمدات</strong>
+        <small>Frozen Food</small>
+      </button>
+
+      <button class="category-card" data-category="المنظفات">
+        <span class="category-icon">🧴</span>
+        <strong>المنظفات</strong>
+        <small>Cleaning Products</small>
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="products-section">
+
+    <div class="section-heading">
+      <div>
+        <span class="section-tag">تسوق واختار</span>
+        <h2 id="productsTitle">اكتشف منتجاتنا</h2>
+      </div>
+
+      <button id="showAllProducts" type="button">
+        عرض كل المنتجات
+      </button>
+    </div>
+
+    <div class="products-toolbar">
+      <input
+        type="search"
+        id="search"
+        placeholder="🔍 ابحث عن منتج..."
+      >
+
+      <select id="categoryFilter">
+        <option value="">كل الأقسام</option>
+        <option value="الخضروات والفاكهة">الخضروات والفاكهة</option>
+        <option value="الألبان والجبن">الألبان والجبن</option>
+        <option value="البقالة والحبوب">البقالة والحبوب</option>
+        <option value="الزيوت والصلصات">الزيوت والصلصات</option>
+        <option value="المشروبات">المشروبات</option>
+        <option value="السناكس والحلويات">السناكس والحلويات</option>
+        <option value="المجمدات">المجمدات</option>
+        <option value="المنظفات">المنظفات</option>
+      </select>
+    </div>
+
+    <div id="productsContainer" class="products">
+      جاري تحميل المنتجات...
+    </div>
+
+  </section>
+
+  <!-- Cart -->
+  <section id="cart" class="cart-section">
+
+    <h2 id="cartTitle">🛍️ سلة المشتريات</h2>
+
+    <div id="cartItems">
+      السلة فارغة
+    </div>
+
+    <div class="cart-total">
+      <h3>
+        <span id="totalLabel">الإجمالي:</span>
+        <span id="total">0</span> EGP
+      </h3>
+
+      <button id="checkoutBtn">
+        إصدار الفاتورة
+      </button>
+    </div>
+
+  </section>
+
+  <!-- Invoice -->
+  <section id="invoice" hidden></section>
+
+</main>
+
+<!-- Footer -->
+<footer>
+  <h3>🛒 Super Market</h3>
+  <p>كل احتياجات بيتك في مكان واحد</p>
+  <p>©️ 2026 Super Market - All Rights Reserved</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
